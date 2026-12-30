@@ -1,10 +1,10 @@
 # AWS Contract Data Pipeline
-Status: in progress
+Status: Completed
 
 ## Goal
 Turn contract PDFs into clean, queryable data.
 
-## Tech (planned)
+## Tech
 S3, Lambda, Glue (PySpark), Athena, Redshift, IAM
 
 ## Fields extracted
